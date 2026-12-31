@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preview — Simple Resume | Beymen Business</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      margin: 0;
+      padding: 2rem 1rem;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    .toolbar { max-width: 820px; margin: 0 auto 1rem; display: flex; justify-content: space-between; align-items: center; }
+    .toolbar a { background: #fff; color: #0f3d66; border: 1px solid #cbd5e1; padding: 0.5rem 0.9rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .badge { font-size: 0.8rem; font-weight: 700; color: #92400e; background: #fef3c7; padding: 0.3rem 0.7rem; border-radius: 999px; }
+    .sheet {
+      position: relative;
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 2.5rem;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+      line-height: 1.55;
+      overflow: hidden;
+    }
+    .watermark {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-30deg);
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: rgba(15, 61, 102, 0.06);
+      letter-spacing: 0.12em;
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .header { text-align: center; margin-bottom: 1.5rem; }
+    h1 { margin: 0 0 0.25rem; font-size: 1.75rem; color: #0f3d66; }
+    .meta { color: #475569; font-size: 0.95rem; }
+    h2 { font-size: 1rem; color: #0f3d66; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.25rem; margin: 1.4rem 0 0.6rem; }
+    ul { margin: 0.35rem 0 0.75rem 1.25rem; }
+    .row { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; margin-top: 0.65rem; }
+    .sub { color: #334155; }
+    p { margin: 0.35rem 0; }
+    @media print {
+      body { display: none !important; }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" oncopy="return false;" oncut="return false;" onselectstart="return false;">
+  <div class="watermark">BEYMEN BUSINESS • VIEW ONLY</div>
+  <div class="toolbar">
+    <a href="../job-seekers.html">← Back to Packages</a>
+    <span class="badge">View Only • Copy Disabled</span>
+  </div>
+  <div class="sheet">
+    <div class="header">
+      <h1>First Name &amp; Last Name</h1>
+      <div class="meta">City &amp; Province Name</div>
+      <div class="meta">Phone Number | Email address | LinkedIn (optional)</div>
+    </div>
+
+    <h2>SUMMARY</h2>
+    <p>Summary of skills, work experience and education related to the position. Analyze the job description carefully and highlight relevant tasks/skills from your experience. (i.e. Experienced in handling administrative tasks, ensuring compliance with industry regulations, and maintaining accurate records). You can use the paragraph format or list as bullet points.</p>
+
+    <h2>WORK EXPERIENCE</h2>
+    <div class="row"><span>Position Name</span><span>Month/Year</span></div>
+    <div class="sub">Workplace Name, City Name, Country</div>
+    <ul>
+      <li>Duties and responsibilities</li>
+      <li>Duties and responsibilities</li>
+      <li>Achievements/leadership skills (if relevant)</li>
+      <li>Start your duties with action words, such as “managed, coordinated, led” etc.</li>
+    </ul>
+
+    <h2>EDUCATION</h2>
+    <div class="row"><span>Degree and Department (i.e. Bachelor’s Degree in Chemistry)</span><span>Month/Year</span></div>
+    <div class="sub">University/School Name, City, Country</div>
+
+    <h2>TRAININGS/CERTIFICATIONS/LICENSES</h2>
+    <p>Provide title, institution name, and dates in year format.</p>
+
+    <h2>SKILLS</h2>
+    <p>List 5-6 soft, professional or technical skills related to the position.</p>
+    <p>i.e. “Cleaning and sanitization”, for a housekeeping role, or “Microsoft Office” for an administrative position.</p>
+
+    <h2>REFERENCES</h2>
+    <p>Leave as “Available upon request.”</p>
+  </div>
+  <script>
+    document.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+    document.addEventListener("copy", function (e) { e.preventDefault(); });
+    document.addEventListener("cut", function (e) { e.preventDefault(); });
+    document.addEventListener("selectstart", function (e) { e.preventDefault(); });
+    document.addEventListener("dragstart", function (e) { e.preventDefault(); });
+    document.addEventListener("keydown", function (e) {
+      if ((e.ctrlKey || e.metaKey) && ["c", "x", "a", "s", "p", "u"].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>

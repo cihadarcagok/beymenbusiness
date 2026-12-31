@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Employers — Post a Job in Newfoundland &amp; Labrador | Beymen Business</title>
+  <meta name="description" content="Hire local talent in Newfoundland and Labrador. Post a 30-day job listing for $30 CAD + HST (first 59 employers launch offer, regular $59 CAD)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://beymenbusiness.com/employers.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Beymen Business" />
+  <meta property="og:title" content="For Employers — Post a Job in Newfoundland &amp; Labrador | Beymen Business" />
+  <meta property="og:description" content="Hire local talent in Newfoundland and Labrador. Post a 30-day job listing for $30 CAD + HST (first 59 employers launch offer, regular $59 CAD)." />
+  <meta property="og:url" content="https://beymenbusiness.com/employers.html" />
+  <meta property="og:image" content="https://beymenbusiness.com/assets/beymen-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="For Employers — Post a Job in Newfoundland &amp; Labrador | Beymen Business" />
+  <meta name="twitter:description" content="Hire local talent in Newfoundland and Labrador. Post a 30-day job listing for $30 CAD + HST (first 59 employers launch offer, regular $59 CAD)." />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/beymen-favicon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/beymen-favicon.png" />
+  <link rel="apple-touch-icon" href="assets/beymen-favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Beymen Business Home">
+        <img
+          src="assets/beymen-logo.png"
+          alt="Beymen Business - Local Jobs. Local Employers. Newfoundland &amp; Labrador"
+          class="site-logo"
+          width="356"
+          height="96"
+          decoding="async"
+        />
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link pill-link">Home</a>
+        <a href="jobs.html" class="nav-link pill-link">Jobs</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link pill-link nav-dropdown-toggle active" aria-expanded="false">Services ▾</button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="job-seekers.html" role="menuitem" class="">For Job Seekers</a>
+            <a href="employers.html" role="menuitem" class="active">For Employers</a>
+          </div>
+        </div>
+        <a href="resume-standards.html" class="nav-link pill-link">Resume Standards</a>
+        <a href="interview-tips.html" class="nav-link pill-link">Interview Tips</a>
+        <a href="about.html" class="nav-link pill-link">About</a>
+        <a href="faq.html" class="nav-link pill-link">FAQ</a>
+        <a href="contact.html" class="nav-link pill-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-main">
+    <section class="page-view active section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h1>For Employers — Job Posting</h1>
+          <p>Connect directly with motivated newcomers and local applicants across Newfoundland &amp; Labrador.</p>
+        </div>
+
+        <div class="promo-banner">
+          <div class="promo-text">
+            <span class="badge badge-light">First 59 Employers Offer • 30-Day Listing</span>
+            <h2>Hire Local Talent in Newfoundland &amp; Labrador</h2>
+            <p>Special launch campaign for the <strong>first 59 employers</strong>: post your open role for just <strong>$30 CAD + HST</strong> instead of the regular <strong>$59 CAD</strong>.</p>
+            <div class="promo-price">
+              <span class="price-new">$30 CAD <small>+ HST</small></span>
+              <span class="price-old">$59 CAD</span>
+              <span class="promo-note">First 59 employers only</span>
+            </div>
+          </div>
+          <div class="promo-action">
+            <button type="button" id="openJobFormBtn" class="btn btn-primary btn-lg" aria-expanded="false" aria-controls="employerJobFormPanel">Post a Job</button>
+            <small class="muted-note">Fast 24h approval &amp; email confirmation</small>
+          </div>
+        </div>
+
+        <!-- Inline Employer Job Posting Form (Formspree xnpvwrrq) -->
+        <div id="employerJobFormPanel" class="job-form-panel" hidden>
+          <div class="job-form-header">
+            <h3>Publish a New Job Listing</h3>
+            <button type="button" id="closeJobFormBtn" class="btn btn-sm btn-secondary">Close</button>
+          </div>
+          <form id="employerJobForm" action="https://formspree.io/f/xnpvwrrq" method="POST" class="job-form-grid">
+            <div class="form-field">
+              <label for="jobTitle">Job Title *</label>
+              <input type="text" id="jobTitle" name="title" required placeholder="e.g., Delivery Driver (Class 5)" />
+            </div>
+            <div class="form-field">
+              <label for="jobCompany">Company Name *</label>
+              <input type="text" id="jobCompany" name="company" required placeholder="e.g., North Atlantic Supply" />
+            </div>
+            <div class="form-field">
+              <label for="jobCity">Location *</label>
+              <select id="jobCity" name="city" required>
+            <option value="St. John's">St. John's</option>
+            <option value="Conception Bay South">Conception Bay South</option>
+            <option value="Paradise">Paradise</option>
+            <option value="Mount Pearl">Mount Pearl</option>
+            <option value="Corner Brook">Corner Brook</option>
+            <option value="Grand Falls-Windsor">Grand Falls-Windsor</option>
+            <option value="Gander">Gander</option>
+            <option value="Portugal Cove–St. Philip's">Portugal Cove–St. Philip's</option>
+            <option value="Torbay">Torbay</option>
+            <option value="Clarenville">Clarenville</option>
+            <option value="Stephenville">Stephenville</option>
+            <option value="Bay Roberts">Bay Roberts</option>
+            <option value="Marystown">Marystown</option>
+            <option value="Deer Lake">Deer Lake</option>
+            <option value="Carbonear">Carbonear</option>
+            <option value="Channel-Port aux Basques">Channel-Port aux Basques</option>
+            <option value="Pasadena">Pasadena</option>
+            <option value="Placentia">Placentia</option>
+            <option value="Lewisporte">Lewisporte</option>
+            <option value="Bonavista">Bonavista</option>
+            <option value="Bishop's Falls">Bishop's Falls</option>
+            <option value="Springdale">Springdale</option>
+            <option value="Harbour Grace">Harbour Grace</option>
+            <option value="Botwood">Botwood</option>
+            <option value="Spaniard's Bay">Spaniard's Bay</option>
+            <option value="Holyrood">Holyrood</option>
+            <option value="Logy Bay-Middle Cove-Outer Cove">Logy Bay-Middle Cove-Outer Cove</option>
+            <option value="Burin">Burin</option>
+            <option value="St. Anthony">St. Anthony</option>
+            <option value="Grand Bank">Grand Bank</option>
+            <option value="Twillingate">Twillingate</option>
+            <option value="Fogo Island">Fogo Island</option>
+            <option value="Pouch Cove">Pouch Cove</option>
+            <option value="New-Wes-Valley">New-Wes-Valley</option>
+            <option value="Glovertown">Glovertown</option>
+            <option value="Kippens">Kippens</option>
+            <option value="Gambo">Gambo</option>
+            <option value="Wabana">Wabana</option>
+            <option value="Flatrock">Flatrock</option>
+            <option value="Victoria">Victoria</option>
+            <option value="Trinity Bay North">Trinity Bay North</option>
+            <option value="Witless Bay">Witless Bay</option>
+            <option value="Stephenville Crossing">Stephenville Crossing</option>
+            <option value="Massey Drive">Massey Drive</option>
+            <option value="Bay Bulls">Bay Bulls</option>
+            <option value="Humber Arm South">Humber Arm South</option>
+            <option value="Harbour Breton">Harbour Breton</option>
+            <option value="Upper Island Cove">Upper Island Cove</option>
+            <option value="Clarke's Beach">Clarke's Beach</option>
+            <option value="Baie Verte">Baie Verte</option>
+            <option value="Fortune">Fortune</option>
+            <option value="Irishtown-Summerside">Irishtown-Summerside</option>
+            <option value="St. Alban's">St. Alban's</option>
+            <option value="Burgeo">Burgeo</option>
+            <option value="St. George's">St. George's</option>
+            <option value="Centreville-Wareham-Trinity">Centreville-Wareham-Trinity</option>
+            <option value="St. Lawrence">St. Lawrence</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="jobCategory">Category *</label>
+              <select id="jobCategory" name="category" required>
+            <option value="Driving &amp; Logistics">Driving &amp; Logistics</option>
+            <option value="Healthcare Support">Healthcare Support</option>
+            <option value="Retail">Retail</option>
+            <option value="Seasonal">Seasonal</option>
+            <option value="Hospitality &amp; Food Service">Hospitality &amp; Food Service</option>
+            <option value="Construction &amp; Trades">Construction &amp; Trades</option>
+            <option value="Warehouse &amp; Distribution">Warehouse &amp; Distribution</option>
+            <option value="Customer Service &amp; Call Center">Customer Service &amp; Call Center</option>
+            <option value="Administration &amp; Office">Administration &amp; Office</option>
+            <option value="Cleaning &amp; Janitorial">Cleaning &amp; Janitorial</option>
+            <option value="Security &amp; Facilities">Security &amp; Facilities</option>
+            <option value="Agriculture, Fishery &amp; Marine">Agriculture, Fishery &amp; Marine</option>
+            <option value="Childcare &amp; Education Support">Childcare &amp; Education Support</option>
+            <option value="IT &amp; Technical Support">IT &amp; Technical Support</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="jobType">Employment Type *</label>
+              <input type="text" id="jobType" name="type" required placeholder="e.g., Full-Time / Part-Time" />
+            </div>
+            <div class="form-field">
+              <label for="jobPay">Pay Rate *</label>
+              <input type="text" id="jobPay" name="pay" required placeholder="e.g., $19 - $22/hr" />
+            </div>
+            <div class="form-field form-field-full">
+              <label for="jobApplyEmail">Application Email or Link *</label>
+              <input type="text" id="jobApplyEmail" name="applyContact" required placeholder="e.g., hiring@company.ca or https://..." />
+            </div>
+            <div class="form-field form-field-full">
+              <label for="jobSummary">Job Summary &amp; Requirements *</label>
+              <textarea id="jobSummary" name="summary" rows="3" required placeholder="Describe daily duties, shifts, licenses, or newcomer-friendly training..."></textarea>
+            </div>
+            <div class="form-field form-field-full form-actions">
+              <button type="submit" class="btn btn-primary">Submit for Approval</button>
+            </div>
+          </form>
+          <div id="jobFormStatus" class="form-status" role="status" aria-live="polite"></div>
+          <div id="employerPaymentBox" class="payment-box" hidden>
+            <p><strong>Step 2 — Complete $30 CAD Payment:</strong> After submitting your listing for approval, complete your 30-day listing payment via PayPal and reference your company &amp; job title.</p>
+            <a href="https://www.paypal.com/ncp/payment/NT6JBHACXT2TW" target="_blank" rel="noopener noreferrer" class="btn btn-paypal">Pay $30 CAD on PayPal</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p>Serving Newfoundland and Labrador, Canada.</p>
+        <p class="footer-meta">Email: <a href="mailto:hello@beymenbusiness.com">hello@beymenbusiness.com</a></p>
+      </div>
+      <div class="footer-right">
+        <p class="footer-meta">&copy; <span id="currentYear">2026</span> Beymen Business. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
